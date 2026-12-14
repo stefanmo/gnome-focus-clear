@@ -12,6 +12,9 @@
 //           notifications under one browser source and put the site's host
 //           in the body.
 //
+// AI-generated code, provided as is, without warranty of any kind. The author
+// accepts no responsibility or liability for its use. See README.md.
+//
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 import Shell from 'gi://Shell';

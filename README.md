@@ -10,6 +10,13 @@ Slack's notifications, and switching to Teams clears Teams'.
 
 GNOME Shell 46 to 51, Wayland or X11.
 
+> [!WARNING]
+> **AI-generated code, no accountability.** This extension was written by an
+> AI assistant. It is provided as is, without warranty of any kind, and the
+> author accepts no responsibility or liability for anything that results from
+> installing or using it. Read the code before you install it, and use it at
+> your own risk.
+
 ## Install
 
 ```sh
