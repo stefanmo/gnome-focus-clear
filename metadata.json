@@ -1,0 +1,8 @@
+{
+  "uuid": "focus-clear@stefanmo.github.io",
+  "name": "Clear Notifications on Focus",
+  "description": "Removes an app's notifications from the message tray when you switch to one of its windows. Built for Slack and Microsoft Teams (PWA), which never withdraw notifications after you read the message. Add apps by editing the RULES list in extension.js.",
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/stefanmo/gnome-focus-clear",
+  "version": 1
+}
